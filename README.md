@@ -4,7 +4,7 @@
 
 ---
 
-*By [Staff Reporter] | June 8, 2026*
+*June 8, 2026*
 
 ---
 
